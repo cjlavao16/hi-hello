@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hi Daphne! 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <div id="stars" aria-hidden="true"></div>
+
+  
+  <section id="intro" class="screen">
+    <h1>Hi Daphne! 💗</h1>
+    <p class="sub">Click this!</p>
+    <button id="introHeart" class="intro-heart" aria-label="Open">
+      <span class="heart-box"><span class="px" id="introPx"></span></span>
+    </button>
+    <button id="startBtn" class="btn blink">START</button>
+  </section>
+
+  
+  <section id="main" class="screen hidden">
+    <button id="musicBtn" class="btn small" aria-pressed="false">MUSIC: OFF</button>
+
+    <div class="stage">
+      <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+      <div class="float">
+        <div class="bounce" id="bounce">
+          <div class="beat">
+            <button id="heart" class="heart-btn" aria-label="Pixel heart">
+              <span class="heart-box"><span class="px" id="bigPx"></span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>Made with ❤️</footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
